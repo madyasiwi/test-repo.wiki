@@ -1,0 +1,1 @@
+Some texts which is supposedly appear in the footer section.
